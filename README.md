@@ -1,6 +1,15 @@
 # external-examiner
 html
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile Gallery</title>
+    <link rel="stylesheet" href="project1.css">
+<nav class="navbar">
+</head>
+<body>
 <nav class="navbar">
         <div class="logo">Swift<span>Shop</span></div>
         <ul class="nav-links">
